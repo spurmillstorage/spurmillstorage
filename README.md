@@ -1,6 +1,4 @@
-# SpurStore on Vercel
-
-Put site/, build.mjs and vercel.json at the root of a private GitHub repository. Import it in Vercel Pro. Choose Other and use vercel.json defaults. The build runs node build.mjs and serves dist. No external dependencies are required.
+Upload all extracted files together in the repository root. No site folder is required.
 
 Leave SITE_URL unset for review. Noindex controls indexing only. Enable deployment protection for restricted access. Confirm contact details, office rent, unit sizes, photo permissions and the sample storage rate before launch. Enquiries open drafts in email or WhatsApp. Keep site/app.js, calculator copy and business details in build.mjs aligned.
 
